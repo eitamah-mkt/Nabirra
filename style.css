@@ -313,44 +313,46 @@ h1 {
     font-size: 0.95rem;
 }
 
-/* FOOTER POWERED BY HANGAR */
+/* FOOTER POWERED BY HANGAR - MAIS SUTIL */
 .footer-powered {
-    margin-top: 35px;
-    padding-top: 20px;
-    border-top: 1px solid rgba(232, 185, 134, 0.3);
+    margin-top: 25px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(232, 185, 134, 0.2);
     text-align: center;
 }
 
 .powered-link {
     text-decoration: none;
     display: inline-block;
-    padding: 8px 16px;
+    padding: 4px 8px;
     transition: all 0.2s ease;
+    opacity: 0.6;
+}
+
+.powered-link:hover {
+    opacity: 1;
+    transform: translateY(-1px);
 }
 
 .powered-link span {
-    font-size: 0.7rem;
+    font-size: 0.55rem;
     font-weight: 400;
     color: #C99E78;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
     display: block;
 }
 
 .powered-link strong {
-    font-size: 0.85rem;
-    font-weight: 700;
+    font-size: 0.65rem;
+    font-weight: 600;
     color: #8B4513;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.3px;
     transition: color 0.2s ease;
 }
 
 .powered-link:hover strong {
     color: #D98946;
-}
-
-.powered-link:hover {
-    transform: translateY(-2px);
 }
 
 /* responsividade */
@@ -391,6 +393,16 @@ h1 {
     }
     .main-description {
         font-size: 0.9rem;
+    }
+    .footer-powered {
+        margin-top: 18px;
+        padding-top: 8px;
+    }
+    .powered-link span {
+        font-size: 0.5rem;
+    }
+    .powered-link strong {
+        font-size: 0.6rem;
     }
 }
 

@@ -301,6 +301,15 @@ h1 {
     color: #34A853;
 }
 
+/* botão iFood */
+.link-button.ifood i {
+    color: #EA1D2C;
+}
+
+.link-button.ifood:hover {
+    background: #FFF5F5;
+}
+
 .link-button:hover {
     transform: translateY(-3px);
     box-shadow: 0 12px 22px rgba(80, 40, 20, 0.12);
